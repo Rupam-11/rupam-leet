@@ -28,4 +28,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0854-k-similar-strings](https://github.com/Rupam-11/rupam-leet/tree/master/0854-k-similar-strings) |
+## Math
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/Rupam-11/rupam-leet/tree/master/0096-unique-binary-search-trees) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/Rupam-11/rupam-leet/tree/master/0096-unique-binary-search-trees) |
+## Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/Rupam-11/rupam-leet/tree/master/0096-unique-binary-search-trees) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/Rupam-11/rupam-leet/tree/master/0096-unique-binary-search-trees) |
+## Binary Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/Rupam-11/rupam-leet/tree/master/0096-unique-binary-search-trees) |
 <!---LeetCode Topics End-->
