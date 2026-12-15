@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0854-k-similar-strings](https://github.com/Rupam-11/rupam-leet/tree/master/0854-k-similar-strings) |
 | [1850-minimum-adjacent-swaps-to-reach-the-kth-smallest-number](https://github.com/Rupam-11/rupam-leet/tree/master/1850-minimum-adjacent-swaps-to-reach-the-kth-smallest-number) |
 ## Greedy
 |  |
@@ -19,4 +20,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3451-find-invalid-ip-addresses](https://github.com/Rupam-11/rupam-leet/tree/master/3451-find-invalid-ip-addresses) |
+## Hash Table
+|  |
+| ------- |
+| [0854-k-similar-strings](https://github.com/Rupam-11/rupam-leet/tree/master/0854-k-similar-strings) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0854-k-similar-strings](https://github.com/Rupam-11/rupam-leet/tree/master/0854-k-similar-strings) |
 <!---LeetCode Topics End-->
