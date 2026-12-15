@@ -15,4 +15,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1850-minimum-adjacent-swaps-to-reach-the-kth-smallest-number](https://github.com/Rupam-11/rupam-leet/tree/master/1850-minimum-adjacent-swaps-to-reach-the-kth-smallest-number) |
+## Database
+|  |
+| ------- |
+| [3451-find-invalid-ip-addresses](https://github.com/Rupam-11/rupam-leet/tree/master/3451-find-invalid-ip-addresses) |
 <!---LeetCode Topics End-->
