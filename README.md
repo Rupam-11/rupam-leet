@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/Rupam-11/rupam-leet/tree/master/0096-unique-binary-search-trees) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Rupam-11/rupam-leet/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Rupam-11/rupam-leet/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Tree
 |  |
@@ -52,10 +53,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Rupam-11/rupam-leet/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Rupam-11/rupam-leet/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Rupam-11/rupam-leet/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Enumeration
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Rupam-11/rupam-leet/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Prefix Sum
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Rupam-11/rupam-leet/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Rupam-11/rupam-leet/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
