@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0854-k-similar-strings](https://github.com/Rupam-11/rupam-leet/tree/master/0854-k-similar-strings) |
 | [1850-minimum-adjacent-swaps-to-reach-the-kth-smallest-number](https://github.com/Rupam-11/rupam-leet/tree/master/1850-minimum-adjacent-swaps-to-reach-the-kth-smallest-number) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Rupam-11/rupam-leet/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Rupam-11/rupam-leet/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Greedy
 |  |
 | ------- |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/Rupam-11/rupam-leet/tree/master/0096-unique-binary-search-trees) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Rupam-11/rupam-leet/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Rupam-11/rupam-leet/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Rupam-11/rupam-leet/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Tree
