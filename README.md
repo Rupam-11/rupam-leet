@@ -15,10 +15,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1850-minimum-adjacent-swaps-to-reach-the-kth-smallest-number](https://github.com/Rupam-11/rupam-leet/tree/master/1850-minimum-adjacent-swaps-to-reach-the-kth-smallest-number) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Rupam-11/rupam-leet/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Rupam-11/rupam-leet/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rupam-11/rupam-leet/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
 | ------- |
 | [1850-minimum-adjacent-swaps-to-reach-the-kth-smallest-number](https://github.com/Rupam-11/rupam-leet/tree/master/1850-minimum-adjacent-swaps-to-reach-the-kth-smallest-number) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rupam-11/rupam-leet/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Database
 |  |
 | ------- |
@@ -27,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0854-k-similar-strings](https://github.com/Rupam-11/rupam-leet/tree/master/0854-k-similar-strings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rupam-11/rupam-leet/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -82,4 +85,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Rupam-11/rupam-leet/tree/master/2104-sum-of-subarray-ranges) |
+## Sorting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rupam-11/rupam-leet/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rupam-11/rupam-leet/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
