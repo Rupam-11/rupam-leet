@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/Rupam-11/rupam-leet/tree/master/0096-unique-binary-search-trees) |
+| [0319-bulb-switcher](https://github.com/Rupam-11/rupam-leet/tree/master/0319-bulb-switcher) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -96,4 +97,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rupam-11/rupam-leet/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Rupam-11/rupam-leet/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
