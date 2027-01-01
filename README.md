@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/Rupam-11/rupam-leet/tree/master/0096-unique-binary-search-trees) |
+| [0278-first-bad-version](https://github.com/Rupam-11/rupam-leet/tree/master/0278-first-bad-version) |
 ## Binary Tree
 |  |
 | ------- |
@@ -143,4 +144,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Rupam-11/rupam-leet/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Rupam-11/rupam-leet/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
